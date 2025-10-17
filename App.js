@@ -14,9 +14,9 @@ export default function App() {
         <Text style={styles.schoolName}>EMSI MAARIF</Text>
         <View style={styles.info}>
         <Text style={styles.label}>Nom : <Text
-          style={styles.value}>TENSAOUI</Text></Text>
+          style={styles.value}>Jaabouk</Text></Text>
         <Text style={styles.label}>Prénom : <Text
-          style={styles.value}>ALI</Text></Text>
+          style={styles.value}>Yassine</Text></Text>
         <Text style={styles.label}>Année universitaire : <Text
           style={styles.value}>2025 / 2026</Text></Text>
         </View>
